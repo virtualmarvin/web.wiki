@@ -1,4 +1,4 @@
-# Data
+# Connecting
 
 We have opted to use Postgres for the database and it has been tested locally with 15.4 version of Postres.
 
